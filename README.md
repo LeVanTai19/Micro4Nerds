@@ -13,7 +13,6 @@
 |:-------------------:|:--------------:|:-----------------:|:--------:|
 | <img src="https://github.com/user-attachments/assets/ac095a88-a8d3-4d18-acee-a748df38165c" width="200"> | <img src="https://github.com/user-attachments/assets/3f4478d8-99e7-43f3-ae96-89ba5060d013" width="200"> | <img src="https://github.com/user-attachments/assets/c2d13d03-7d20-412c-98c4-a963a153da8c"  width="200"> | <img src="https://github.com/user-attachments/assets/6b90387c-268c-4c7f-b734-bbef168d525e" width="200"> |
 
-*(Lưu ý: Thay thế `LINK_ANH_CUA_BAN` bằng link ảnh thực tế của bạn)*
 
 ## 📖 Giới thiệu dự án
 
